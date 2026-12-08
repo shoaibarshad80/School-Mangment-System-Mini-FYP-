@@ -1,5 +1,7 @@
 # 🎓 School Management System (Java)
 
+![Language](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) ![Platform](https://img.shields.io/badge/platform-Desktop-24292F?logo=project&logoColor=white) ![Stars](https://img.shields.io/github/stars/shoaibarshad80/School-Mangment-System-Mini-FYP-?style=social) ![Last%20Commit](https://img.shields.io/github/last-commit/shoaibarshad80/School-Mangment-System-Mini-FYP-/main?label=last%20commit)
+
 A **professional, file-based School Management System** developed in **Java (Swing + Core Java)** as a **Software Engineering academic project**. The system manages **students, teachers, classes, subjects, attendance, marks, and fee records** using a structured CSV-based data storage approach.
 
 This project demonstrates strong understanding of **OOP concepts, data persistence, modular design, and role-based access control** without using external databases.
@@ -184,3 +186,9 @@ Riphah Internatinal University, Islamabad
 ## 📄 License
 
 This project is developed for **educational purposes** and may be reused or modified for learning and academic projects.
+
+---
+
+⭐ **Found this project useful? Give it a star — it really helps!**
+
+Connect: [GitHub](https://github.com/shoaibarshad80) · [Portfolio](https://shoaibarshad-seven.vercel.app) · [LinkedIn](https://linkedin.com/in/shoaib-arshad-24200339b)
